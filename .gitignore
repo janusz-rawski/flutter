@@ -11,3 +11,5 @@ build/
 # Local SSH keys (do not commit)
 key_ssh
 key_ssh.pub
+.flutter-plugins
+.flutter-plugins-dependencies
